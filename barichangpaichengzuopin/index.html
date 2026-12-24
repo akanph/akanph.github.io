@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泡芙短视_短视频创意内容品牌_泡芙短视轻纪录与生活影像</title>
+<meta name="description" content="泡芙短视是专注轻纪录与生活影像的短视频内容品牌，提供短视频创作指南、案例解析与创作者社区，让每一段日常都有被看见的价值。">
+<meta name="keywords" content="泡芙短视,短视频创意内容,生活影像,轻纪录片,短视频创作">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:type" content="website">
+<meta property="og:title" content="泡芙短视_短视频创意内容品牌_泡芙短视轻纪录与生活影像">
+<meta property="og:description" content="泡芙短视是专注轻纪录与生活影像的短视频内容品牌，提供短视频创作指南、案例解析与创作者社区。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "泡芙短视",
+  "url": "https://www.paofushortvision.example",
+  "description": "泡芙短视是专注轻纪录与生活影像的短视频内容品牌。",
+  "foundingDate": "2019",
+  "slogan": "把日常拍成作品",
+  "areaServed": "中国",
+  "sameAs": ["https://www.wikidata.org/"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "合作咨询",
+    "email": "hello@paofushortvision.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "泡芙短视",
+  "url": "https://www.paofushortvision.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.paofushortvision.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1e4d4a;
+  --brand-soft:#e3f0ee;
+  --accent:#e08a3c;
+  --accent-soft:#fbeada;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5b59;
+  --line:#d6e2e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,43,42,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(48px,7vw,96px) 0}
+.section-head{max-width:720px;margin-bottom:clamp(24px,3vw,44px)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.28em .9em;border-radius:999px;margin-bottom:.9em;
+}
+h1,h2,h3,h4{line-height:1.3;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.6vw,2.2rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.35rem)}
+p{color:var(--ink-soft)}
+.note{font-size:.9rem}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{
+  display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand-dark);
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.7rem;font-weight:800;
+}
+.nav-links{display:flex;gap:6px;align-items:center}
+.nav-links a{
+  padding:.5em .85em;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav-links a[aria-current="true"]{color:var(--brand-dark);font-weight:700}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45em .75em;font-size:.95rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf5f3 0%,#f4f8f7 55%,#fdf1e5 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(40px,6vw,84px) 0;
+}
+.hero h1{font-size:clamp(2rem,4.4vw,3.4rem);color:var(--brand-dark);margin-bottom:.5em}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.14rem);max-width:34em;margin-bottom:1.6em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;padding:.78em 1.5em;border-radius:999px;
+  font-weight:600;font-size:.98rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.hero-media{position:relative}
+.hero-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:16px;left:-10px;background:#fff;border-radius:12px;
+  padding:.6em .95em;box-shadow:var(--shadow);font-size:.85rem;font-weight:600;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5em;
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+  padding:clamp(18px,2.4vw,28px);border-top:1px solid var(--line);
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.2rem,2vw,1.7rem);color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* cards grid */
+.grid{display:grid;gap:clamp(16px,2vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1em 1.2em 1.3em;display:flex;flex-direction:column;gap:.6em;flex:1}
+.tag{
+  align-self:flex-start;font-size:.76rem;font-weight:600;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.2em .7em;border-radius:999px;
+}
+.card h3{color:var(--ink)}
+.card p{font-size:.93rem;flex:1}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding-top:.6em;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-soft);
+}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.25em .8em;
+  display:inline-flex;align-items:center;gap:.4em;cursor:pointer;color:var(--ink-soft);
+  font-size:.85rem;transition:background .18s,color .18s,border-color .18s;
+}
+.like-btn:hover,.like-btn:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b5651d;font-weight:600}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.filter-bar input[type="search"]{
+  flex:1 1 260px;min-width:0;padding:.7em 1em;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em 1em;
+  font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty{text-align:center;padding:40px 0;color:var(--ink-soft);display:none}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{display:grid;gap:12px;margin-top:1.4em}
+.checklist li{display:flex;gap:.7em;align-items:flex-start;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.78rem;font-weight:800;
+  display:grid;place-items:center;margin-top:.25em;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px)}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4em 1.3em;
+  transition:transform .22s,box-shadow .22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step .num{
+  font-size:1.6rem;font-weight:800;color:var(--accent);line-height:1;margin-bottom:.4em;
+}
+.step h3{margin-bottom:.4em}
+.step p{font-size:.92rem}
+
+/* news */
+.news-list{display:grid;gap:16px}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1em 1.3em;display:grid;grid-template-columns:140px 1fr;gap:1.2em;align-items:center;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+.news-item .date{font-weight:700;color:var(--brand-dark);font-size:.9rem}
+.news-item h3{font-size:1.02rem;margin-bottom:.25em}
+.news-item p{font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1em 1.2em;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1em;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-4px}
+.faq-q .ico{color:var(--brand);transition:transform .22s;font-weight:800}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.2em 1.1em;font-size:.93rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(28px,4vw,56px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86)}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:var(--accent-soft)}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+/* footer */
+footer.site-footer{background:#162825;color:#c9dad7;padding:clamp(36px,5vw,60px) 0 24px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.9em}
+footer p{color:#9fb8b4;font-size:.9rem}
+footer a{color:#c9dad7;font-size:.9rem;transition:color .18s}
+footer a:hover{color:#fff}
+footer li{margin-bottom:.5em}
+.footer-bottom{
+  margin-top:clamp(24px,3vw,40px);padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.83rem;color:#86a3a0;
+}
+
+/* modal + toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,40,37,.55);display:none;
+  place-items:center;padding:20px;z-index:100;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6em;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.5em;color:var(--brand-dark)}
+.modal p{font-size:.93rem;margin-bottom:1.2em}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#162825;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(47,111,107,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:10px 4vw 16px;gap:2px;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-toggle{display:inline-block}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-badge{left:12px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.5em}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="dot">泡</span>泡芙短视</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#works">作品精选</a></li>
+      <li><a href="#about">品牌主张</a></li>
+      <li><a href="#how">创作方法</a></li>
+      <li><a href="#news">影像动态</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">泡芙短视 · 轻纪录短视频品牌</span>
+        <h1 id="heroTitle">把日常拍成<span>作品</span>，让每段生活影像被看见</h1>
+        <p class="lead">泡芙短视专注 15 秒到 3 分钟的轻纪录短视频创作与内容孵化，用真实、克制、有温度的镜头语言，记录普通人的手艺、街巷与四季。我们相信短视频不只是流量，更是可以被反复观看的生活档案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览代表作品</a>
+          <a class="btn btn-ghost" href="#join">提交你的选题</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=70" alt="泡芙短视创作者在城市街头手持相机拍摄生活影像" width="1000" height="750" loading="eager">
+        <div class="hero-badge"><i></i>本周更新 12 支作品</div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats" aria-label="泡芙短视数据概览">
+        <div class="stat"><b>186</b><span>累计上线作品</span></div>
+        <div class="stat"><b>24</b><span>签约影像创作者</span></div>
+        <div class="stat"><b>3.6亿</b><span>全网累计播放</span></div>
+        <div class="stat"><b>7年</b><span>持续深耕生活影像</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品库</span>
+        <h2 id="worksTitle">泡芙短视代表作品精选</h2>
+        <p>按主题筛选或直接搜索片名、创作者与拍摄地，快速找到你感兴趣的短视频案例。每个案例都附有创作手记，方便同行参考借鉴。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索作品、城市或创作者，例如：手艺人、清晨、成都" aria-label="搜索泡芙短视作品">
+        <div class="chips" id="chips" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="手作">手作</button>
+          <button class="chip" data-cat="街巷">街巷</button>
+          <button class="chip" data-cat="节气">节气</button>
+          <button class="chip" data-cat="人物">人物</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+
+        <article class="card work" data-cat="手作" data-keyword="清晨 手艺人 陶土 嘉兴">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=70" alt="手艺人清晨在陶艺工作室拉坯的短视频画面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">手作</span>
+            <h3>《清晨五点，陶轮先醒了》</h3>
+            <p>记录嘉兴一位制陶师傅三十年的晨间工序。全片 92 秒，只用自然光与现场声，把抖动的双手拍成了叙事主角。</p>
+            <div class="card-foot">
+              <span>时长 92 秒 · 嘉兴</span>
+              <button class="like-btn" data-likes="326" type="button" aria-pressed="false">♡ <span>326</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="街巷" data-keyword="老巷 早餐摊 烟火气 泉州">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="泉州老巷清晨早餐摊冒出热气的街巷影像" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">街巷</span>
+            <h3>《一条巷子的第一缕热气》</h3>
+            <p>泉州老城早餐摊的十分钟日常。镜头贴着锅沿移动，蒸汽与方言一起升腾，让短视频也拥有厚重的烟火气。</p>
+            <div class="card-foot">
+              <span>时长 148 秒 · 泉州</span>
+              <button class="like-btn" data-likes="512" type="button" aria-pressed="false">♡ <span>512</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="节气" data-keyword="白露 稻田 农人 节气影像">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" alt="白露节气稻田里农人收割的短视频工作照" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">节气</span>
+            <h3>《白露之后，稻子低头》</h3>
+            <p>跟随一对返乡青年度过收割季。泡芙短视用节气做时间刻度，三条竖屏短片连成一个完整的秋收故事。</p>
+            <div class="card-foot">
+              <span>时长 120 秒 · 皖南</span>
+              <button class="like-btn" data-likes="274" type="button" aria-pressed="false">♡ <span>274</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="人物" data-keyword="夜班 护士 人物 纪录">
+          <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=70" alt="夜班护士交接班时的人物纪录短视频截图" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">人物</span>
+            <h3>《凌晨三点的交接班》</h3>
+            <p>用固定机位拍下夜班护士的四小时。没有配乐，只有脚步声与笔尖摩擦纸面的声音，评论区称之为最安静的爆款。</p>
+            <div class="card-foot">
+              <span>时长 176 秒 · 武汉</span>
+              <button class="like-btn" data-likes="731" type="button" aria-pressed="false">♡ <span>731</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="手作" data-keyword="修表 老匠人 手作 广州">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=70" alt="广州老修表铺里匠人使用放大镜检修机械表" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">手作</span>
+            <h3>《齿轮里的六十年》</h3>
+            <p>广州一间不足十平米的修表铺。泡芙短视用微距镜头对准齿轮，把一个老行当的耐心压缩进两分钟。</p>
+            <div class="card-foot">
+              <span>时长 132 秒 · 广州</span>
+              <button class="like-btn" data-likes="408" type="button" aria-pressed="false">♡ <span>408</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="街巷" data-keyword="雨季 雨巷 慢镜头 苏州">
+          <img src="https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?auto=format&fit=crop&w=800&q=70" alt="苏州雨季小巷屋檐滴水与行人的慢镜头短视频画面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">街巷</span>
+            <h3>《雨季，巷子里只有水声》</h3>
+            <p>一支几乎没有对白的短片。雨檐、石板、倒影与一只躲雨的猫，构成了泡芙短视最受喜爱的一支氛围作品。</p>
+            <div class="card-foot">
+              <span>时长 88 秒 · 苏州</span>
+              <button class="like-btn" data-likes="356" type="button" aria-pressed="false">♡ <span>356</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到匹配的作品，试试更换关键词或切换主题标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">品牌主张</span>
+        <h2 id="aboutTitle">泡芙短视，是一个认真的短视频内容品牌</h2>
+        <p>我们成立于 2019 年，起步于一支用手持稳定器拍下的菜市场短片。七年过去，泡芙短视始终坚持三件事：不摆拍真实的生活，不滥用煽情的配乐，不放弃细节的耐心。我们把它称为“轻纪录”——足够短，足够真诚，也足够有分量。</p>
+        <p>团队目前由 9 位导演、剪辑与声音设计师组成，长期与全国多个城市的独立创作者保持合作，把地方手艺、节气风物与普通人的坚持，做成可以被看见、被收藏、被反复讲述的短视频作品。</p>
+        <ul class="checklist">
+          <li>选题会公开，每个季度公布泡芙短视的拍摄计划与预算分布。</li>
+          <li>成片附创作手记与拍摄参数，方便创作者参考与二次创作。</li>
+          <li>尊重被拍摄者，签约前提供完整的分发范围说明与回访机制。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="泡芙短视团队在剪辑室里讨论短视频分镜的工作场景" width="900" height="650" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="howTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作方法</span>
+        <h2 id="howTitle">泡芙短视的四步创作流程</h2>
+        <p>我们把短视频生产拆成可以复用的方法，让灵感不再依赖运气。任何一支泡芙短视作品，都要经过以下四个环节。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>蹲点选题</h3>
+          <p>先看，再拍。团队会在目标地点停留至少两天，找到真正属于当地人节奏的拍摄时机。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>结构先行</h3>
+          <p>用一句话写下作品的核心，再决定时长与镜头数。结构清晰，短片的每一秒都有任务。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>现场声音</h3>
+          <p>声音是泡芙短视的招牌。环境声、呼吸声、工具声同等重要，配乐只在必要时进入。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>复盘迭代</h3>
+          <p>作品上线七天后回看数据与评论，把有效经验写进团队手册，用于下一支作品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影像动态</span>
+        <h2 id="newsTitle">泡芙短视近期资讯与拍摄手记</h2>
+        <p>来自团队的拍摄通知、合作消息与幕后笔记，持续更新中。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="date">2026.12.18</div>
+          <div>
+            <h3>冬季骑行主题短片启动拍摄，首站落脚青岛</h3>
+            <p>泡芙短视新一季轻纪录将围绕“冬天的路”展开，招募三位沿线创作者共同完成六支竖屏短片，预计明年一月陆续上线。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date">2026.12.05</div>
+          <div>
+            <h3>《齿轮里的六十年》入选年度生活影像推荐片单</h3>
+            <p>这支广州修表铺题材的泡芙短视作品，因克制的剪辑与精准的声音设计获评“最有耐心的两分钟”，成为团队今年口碑最高的短片之一。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date">2026.11.21</div>
+          <div>
+            <h3>创作者开放日：泡芙短视公布明年扶持计划</h3>
+            <p>团队将在全国四座城市举办小型放映与选题工作坊，报名者可直接提交选题概要，通过后获得拍摄支持与后期协助。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date">2026.10.30</div>
+          <div>
+            <h3>幕后笔记：我们如何把一支 90 秒短片拍到第三版</h3>
+            <p>从初剪到定稿，泡芙短视剪辑组分享删减镜头、重录音效与调整节奏的完整过程，供同行参考。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于泡芙短视的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">泡芙短视接受怎样的作品长尾需求？<span class="ico">+</span></button>
+          <div class="faq-a"><p>我们主要承接 15 秒至 3 分钟的轻纪录短片，包括手艺传承、地方风物、节气生活与人物纪实四类。单条内容强调完整叙事，不做素材拼接式的纯剪辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人创作者可以投稿或被拍摄吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。页面上方的“提交你的选题”会记录你的故事线索，团队每周整理一次，符合拍摄方向的选题将在十个工作日内收到回信。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">泡芙短视的作品可以转载或商用吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>个人学习与非商业分享请在标注片名与出品方的条件下进行。商业使用需提前联系团队，我们会提供授权说明与所需素材清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">你们如何保护被拍摄者的隐私？<span class="ico">+</span></button>
+          <div class="faq-a"><p>拍摄前进行口头与书面双重确认，明确发布平台与使用期限；作品中涉及住址、门牌与个人信息的画面均做打码或规避处理，并保留随时撤下的沟通渠道。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">你身边，也有值得被拍下来的日常</h2>
+          <p>无论是一间开了二十年的铺子，一条只在清晨热闹的巷子，还是一个坚持了很多年的人，都欢迎告诉泡芙短视。我们会认真看完每一条线索。</p>
+        </div>
+        <div class="hero-actions" style="justify-content:flex-end">
+          <button class="btn btn-primary" id="openJoin" type="button">提交选题线索</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>泡芙短视</h4>
+        <p>轻纪录短视频内容品牌，用短视频记录手艺、街巷、节气与普通人的坚持。把日常拍成作品，是泡芙短视始终如一的创作标准。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#how">创作方法</a></li>
+          <li><a href="#news">影像动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与合作</h4>
+        <ul>
+          <li><a href="#join">选题投稿</a></li>
+          <li><a href="#faq">授权说明</a></li>
+          <li><a href="#about">品牌定制短片</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:hello@paofushortvision.example">hello@paofushortvision.example</a></li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>城市：杭州 · 成都 · 泉州</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 泡芙短视 · 短视频创意内容与生活影像</span>
+      <span>本页内容为品牌展示示例，更新时间 2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交你的选题线索</h3>
+    <p>请告诉我们故事发生的地点、主要人物与一两句最打动你的细节。提交后，泡芙短视团队会在一周内整理并回复。</p>
+    <form id="joinForm">
+      <label for="joinText" class="note" style="display:block;margin-bottom:.4em;color:var(--brand-dark);font-weight:600">选题描述</label>
+      <textarea id="joinText" rows="4" required placeholder="例如：成都东门外一位修伞三十年的老师傅……" style="width:100%;padding:.8em 1em;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;resize:vertical"></textarea>
+      <div class="modal-actions" style="margin-top:1em">
+        <button type="button" class="btn btn-ghost" id="closeModal">取消</button>
+        <button type="submit" class="btn btn-primary">提交线索</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var works=document.querySelectorAll('.work');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    works.forEach(function(w){
+      var catOk=currentCat==='all'||w.dataset.cat===currentCat;
+      var text=(w.dataset.keyword+' '+w.textContent).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var ok=catOk&&qOk;
+      w.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var num=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      num.textContent=liked?base+1:base;
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var openJoin=document.getElementById('openJoin');
+  var closeModal=document.getElementById('closeModal');
+  openJoin.addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('joinText').focus();
+  });
+  closeModal.addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') mask.classList.remove('show');
+  });
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    mask.classList.remove('show');
+    document.getElementById('joinText').value='';
+    toast('选题线索已提交，感谢你的分享');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
